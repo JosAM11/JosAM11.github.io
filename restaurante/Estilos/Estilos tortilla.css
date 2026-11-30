@@ -7,12 +7,16 @@ h1{
 }
 
 body{
-background-color:rgb(19, 117, 36) 
+background-color:rgb(148, 228, 161) 
 
 }
 
 h2{
     background-color:darkgoldenrod
+}
+
+a {
+  text-decoration: none;
 }
 
 a:hover{

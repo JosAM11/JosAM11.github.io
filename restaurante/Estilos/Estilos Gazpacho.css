@@ -3,7 +3,7 @@ header{
 }
 
 body{
-background-color:rgb(19, 117, 36) 
+background-color:rgb(148, 228, 161)  
 }
 
 h1{
@@ -12,6 +12,10 @@ h1{
 
 h2{
      background-color: lightcoral;
+}
+
+a {
+  text-decoration: none;
 }
 
 a:hover{

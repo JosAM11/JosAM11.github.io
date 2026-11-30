@@ -10,6 +10,10 @@ main{
     text-align: center; 
 }
 
+a {
+  text-decoration: none;
+}
+
 .class1{
 
     color: black;

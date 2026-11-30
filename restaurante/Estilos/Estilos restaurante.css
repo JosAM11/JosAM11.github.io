@@ -14,7 +14,7 @@ nav{
 text-align: center;
  color: black;  
 word-spacing: 10px;
-background-color: #0ea0b3d5
+background-color: #95e7f1d5
 }
 
 a:hover{
@@ -22,7 +22,7 @@ a:hover{
 }
 
 body{
-background-color:rgb(19, 117, 36) 
+background-color:rgb(148, 228, 161) 
 
 }
 
@@ -31,9 +31,13 @@ text-align: center;
 
 }
 
+a {
+  text-decoration: none;
+}
+
 ul{
 text-align: center;
  color: black;  
 word-spacing: 10px;
-background-color: #0ea0b3d5
+background-color: #95e7f1d5
 }

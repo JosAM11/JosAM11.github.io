@@ -76,7 +76,10 @@ a {
     background-color:  #F0ECF8;
 }
 
-
+table {
+  width: 80%; /* o un valor fijo como 600px */
+  margin: 0 auto;
+}
 
 
 

@@ -30,4 +30,9 @@ td{
       background-color: rgb(13, 199, 60);  
 }
 
+table {
+  width: 80%; 
+  margin: 0 auto;
+}
+
 
